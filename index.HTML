@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GEMS Manufacturing Systems - Precision Engineering and Industrial Solutions. ISO Certified manufacturing for Aerospace, Medical, and Defense.">
+    <title>GEMS | Precision Engineering. Proven Excellence.</title>
+    
+    <!-- Swiss-Style Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        slate: '#475569',
+                        actionBlue: '#2563EB',
+                        glass: 'rgba(255, 255, 255, 0.8)',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #FFFFFF; color: #0F172A; }
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.3)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        .swiss-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .glass-nav { backdrop-filter: blur(12px); border-bottom: 1px solid rgba(15, 23, 42, 0.1); }
+        .service-card:hover .icon-box { transform: scale(1.1) rotate(5deg); transition: all 0.4s ease; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav bg-white/90">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-navy flex items-center justify-center rounded-sm">
+                    <span class="text-white font-bold text-xs">G</span>
+                </div>
+                <span class="font-bold tracking-tighter text-xl uppercase">GEMS <span class="text-slate-400 font-light">MANUFACTURING SYSTEMS</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-10 text-sm font-medium uppercase tracking-widest">
+                <a href="#about" class="hover:text-actionBlue transition-colors">Trust</a>
+                <a href="#services" class="hover:text-actionBlue transition-colors">Expertise</a>
+                <a href="#industries" class="hover:text-actionBlue transition-colors">Sectors</a>
+                <a href="#insights" class="hover:text-actionBlue transition-colors">Insights</a>
+                <a href="#contact" class="bg-navy text-white px-6 py-3 rounded-full hover:bg-actionBlue transition-all">Request Quote</a>
+            </div>
+            <button class="md:hidden"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center hero-gradient pt-20">
+        <div class="max-w-7xl mx-auto px-6 w-full text-white">
+            <div class="max-w-4xl">
+                <div class="flex items-center gap-4 mb-6 reveal">
+                    <span class="h-[1px] w-12 bg-actionBlue"></span>
+                    <span class="uppercase tracking-[0.3em] text-sm font-semibold">Global Manufacturing Modernization</span>
+                </div>
+                <h1 class="text-5xl md:text-8xl font-bold tracking-tighter leading-tight mb-8 reveal">
+                    Precision Engineering. <br><span class="text-actionBlue">Proven Excellence.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-slate-200 mb-10 max-w-2xl font-light leading-relaxed reveal">
+                    Delivering mission-critical components for 20+ years. From deep draw expertise to precision machining, we empower global industries with American-made reliability.
+                </p>
+                <div class="flex flex-wrap gap-4 reveal">
+                    <a href="#contact" class="bg-actionBlue hover:bg-white hover:text-navy px-10 py-5 rounded-full font-bold transition-all flex items-center gap-2">
+                        Get Started <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#services" class="border border-white/30 hover:bg-white/10 px-10 py-5 rounded-full font-bold transition-all backdrop-blur-sm">
+                        Explore Capabilities
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce">
+            <i data-lucide="chevron-down" class="text-white/50"></i>
+        </div>
+    </section>
+
+    <!-- Success Metrics -->
+    <section class="py-20 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-navy mb-2 tracking-tighter">30+</div>
+                    <div class="text-slate-500 uppercase text-xs tracking-widest font-semibold">Years Experience</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-navy mb-2 tracking-tighter">500+</div>
+                    <div class="text-slate-500 uppercase text-xs tracking-widest font-semibold">Projects Completed</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-navy mb-2 tracking-tighter">100%</div>
+                    <div class="text-slate-500 uppercase text-xs tracking-widest font-semibold">ISO 9001 Certified</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-navy mb-2 tracking-tighter">24/7</div>
+                    <div class="text-slate-500 uppercase text-xs tracking-widest font-semibold">Support Cycles</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About GEMS (Trust Section) -->
+    <section id="about" class="py-32 bg-slate-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-20 items-center">
+                <div class="w-full md:w-1/2 relative reveal">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1200" alt="Precision Factory" class="rounded-2xl shadow-2xl relative z-10">
+                    <div class="absolute -top-10 -left-10 w-40 h-40 bg-actionBlue opacity-10 rounded-full blur-3xl"></div>
+                </div>
+                <div class="w-full md:w-1/2 reveal">
+                    <h2 class="text-sm uppercase tracking-widest text-actionBlue font-bold mb-4">Our Heritage</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold tracking-tighter mb-8 text-navy leading-tight">Built on a foundation of precision and absolute trust.</h3>
+                    <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+                        Under CAGE Code 024R0, Indogem Inc has proudly pioneered manufacturing solutions that exceed the rigorous demands of government and private sectors. Our 20-year trajectory is marked by continuous investment in high-tech machinery and human ingenuity.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <i data-lucide="shield-check" class="text-actionBlue shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-navy">ISO 9001:2015 Standards</h4>
+                                <p class="text-sm text-slate-500">Every component is subject to rigorous quality control and metallurgical testing.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <i data-lucide="award" class="text-actionBlue shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-navy">American Innovation</h4>
+                                <p class="text-sm text-slate-500">Proudly designed and manufactured in the USA, serving critical global infrastructure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-navy mb-4">Core Capabilities</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto uppercase tracking-widest text-sm">Industrial Expertise engineered for the future</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group service-card p-10 bg-slate-50 rounded-3xl border border-transparent hover:border-actionBlue/20 hover:bg-white hover:shadow-2xl transition-all reveal">
+                    <div class="icon-box w-16 h-16 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-8 text-actionBlue">
+                        <i data-lucide="layers" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 text-navy">Deep Draw Expertise</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Creating complex metal shapes with extreme precision and structural integrity, optimized for high-volume production.</p>
+                    <a href="#" class="text-actionBlue font-bold flex items-center gap-2 group-hover:gap-4 transition-all uppercase text-xs tracking-widest">Details <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <!-- Card 2 -->
+                <div class="group service-card p-10 bg-slate-50 rounded-3xl border border-transparent hover:border-actionBlue/20 hover:bg-white hover:shadow-2xl transition-all reveal">
+                    <div class="icon-box w-16 h-16 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-8 text-actionBlue">
+                        <i data-lucide="cpu" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 text-navy">Progressive Stamping</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Automated multi-station metal forming process for intricate parts, ensuring consistency and cost-efficiency across millions of cycles.</p>
+                    <a href="#" class="text-actionBlue font-bold flex items-center gap-2 group-hover:gap-4 transition-all uppercase text-xs tracking-widest">Details <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <!-- Card 3 -->
+                <div class="group service-card p-10 bg-slate-50 rounded-3xl border border-transparent hover:border-actionBlue/20 hover:bg-white hover:shadow-2xl transition-all reveal">
+                    <div class="icon-box w-16 h-16 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-8 text-actionBlue">
+                        <i data-lucide="settings" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 text-navy">Precision Machining</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">State-of-the-art CNC machining for tight tolerances and specialized materials, from aerospace alloys to medical polymers.</p>
+                    <a href="#" class="text-actionBlue font-bold flex items-center gap-2 group-hover:gap-4 transition-all uppercase text-xs tracking-widest">Details <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Served -->
+    <section id="industries" class="py-32 bg-navy text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 reveal">
+                <div>
+                    <h2 class="text-sm uppercase tracking-[0.4em] text-actionBlue font-bold mb-4">Market Verticals</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold tracking-tighter">Industries We Empower</h3>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 rounded-2xl overflow-hidden reveal">
+                <div class="p-12 bg-navy hover:bg-white/5 transition-all text-center border-r border-b border-white/10">
+                    <i data-lucide="plane" class="w-12 h-12 mx-auto mb-6 text-actionBlue"></i>
+                    <span class="text-lg font-medium">Aerospace</span>
+                </div>
+                <div class="p-12 bg-navy hover:bg-white/5 transition-all text-center border-r border-b border-white/10">
+                    <i data-lucide="heart-pulse" class="w-12 h-12 mx-auto mb-6 text-actionBlue"></i>
+                    <span class="text-lg font-medium">Medical</span>
+                </div>
+                <div class="p-12 bg-navy hover:bg-white/5 transition-all text-center border-r border-b border-white/10">
+                    <i data-lucide="shield" class="w-12 h-12 mx-auto mb-6 text-actionBlue"></i>
+                    <span class="text-lg font-medium">Defense</span>
+                </div>
+                <div class="p-12 bg-navy hover:bg-white/5 transition-all text-center border-b border-white/10">
+                    <i data-lucide="car" class="w-12 h-12 mx-auto mb-6 text-actionBlue"></i>
+                    <span class="text-lg font-medium">Automotive</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Innovations (Blog Grid) -->
+    <section id="insights" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-16 reveal">
+                <div>
+                    <h2 class="text-4xl font-bold tracking-tighter text-navy mb-2">Technical Insights</h2>
+                    <p class="text-slate-500">The latest in material science and engineering.</p>
+                </div>
+                <a href="#" class="hidden md:block uppercase text-xs font-bold tracking-widest text-actionBlue border-b-2 border-actionBlue/20 pb-1">View Archive</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <article class="reveal">
+                    <div class="overflow-hidden rounded-2xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&q=80&w=800" class="hover:scale-105 transition-transform duration-500 w-full h-64 object-cover">
+                    </div>
+                    <span class="text-actionBlue text-xs font-bold tracking-widest uppercase">Case Study</span>
+                    <h4 class="text-xl font-bold mt-2 mb-4 hover:text-actionBlue transition-colors cursor-pointer">Deep Draw Solutions for Next-Gen Aerospace Fuel Cells</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Exploring how precision engineering reduced weight by 15% in mission-critical applications.</p>
+                </article>
+
+                <article class="reveal" style="transition-delay: 0.1s;">
+                    <div class="overflow-hidden rounded-2xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" class="hover:scale-105 transition-transform duration-500 w-full h-64 object-cover">
+                    </div>
+                    <span class="text-actionBlue text-xs font-bold tracking-widest uppercase">Technical Paper</span>
+                    <h4 class="text-xl font-bold mt-2 mb-4 hover:text-actionBlue transition-colors cursor-pointer">Optimization of Progressive Stamping in High-Volume Medical Devices</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Minimizing waste and maximizing consistency in pharmaceutical component manufacturing.</p>
+                </article>
+
+                <article class="reveal" style="transition-delay: 0.2s;">
+                    <div class="overflow-hidden rounded-2xl mb-6">
+                        <img src="https://www.excelsior.edu/wp-content/uploads/2023/11/What_is_a_Machine_Operator_Blog.jpg" class="hover:scale-105 transition-transform duration-500 w-full h-64 object-cover">
+                    </div>
+                    <span class="text-actionBlue text-xs font-bold tracking-widest uppercase">Innovation</span>
+                    <h4 class="text-xl font-bold mt-2 mb-4 hover:text-actionBlue transition-colors cursor-pointer">The Future of Multi-Axis Precision Machining for Defense</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Integrating AI-driven calibration for zero-tolerance security infrastructure.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="py-32 bg-slate-50">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-navy mb-12 text-center tracking-tighter">Technical FAQ</h2>
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 cursor-pointer group hover:border-actionBlue transition-all">
+                    <div class="flex justify-between items-center" onclick="toggleFaq(0)">
+                        <h4 class="font-bold text-navy">What are your standard lead times?</h4>
+                        <i data-lucide="plus" class="w-5 h-5 transition-transform duration-300" id="faq-icon-0"></i>
+                    </div>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300" id="faq-body-0">
+                        <p class="pt-4 text-slate-500 text-sm">Typical lead times range from 4 to 8 weeks depending on the complexity and volume. Expedited options are available for mission-critical components.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 cursor-pointer group hover:border-actionBlue transition-all">
+                    <div class="flex justify-between items-center" onclick="toggleFaq(1)">
+                        <h4 class="font-bold text-navy">Are you ITAR and ISO certified?</h4>
+                        <i data-lucide="plus" class="w-5 h-5 transition-transform duration-300" id="faq-icon-1"></i>
+                    </div>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300" id="faq-body-1">
+                        <p class="pt-4 text-slate-500 text-sm">Yes, we are ISO 9001:2015 certified and maintain compliance for Aerospace and Defense requirements.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 cursor-pointer group hover:border-actionBlue transition-all">
+                    <div class="flex justify-between items-center" onclick="toggleFaq(2)">
+                        <h4 class="font-bold text-navy">What materials can you handle?</h4>
+                        <i data-lucide="plus" class="w-5 h-5 transition-transform duration-300" id="faq-icon-2"></i>
+                    </div>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300" id="faq-body-2">
+                        <p class="pt-4 text-slate-500 text-sm">We specialize in Stainless Steel, Aluminum, Titanium, and various specialized alloys, as well as high-performance polymers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-navy rounded-[3rem] overflow-hidden flex flex-col lg:flex-row reveal">
+                <!-- Form -->
+                <div class="lg:w-3/5 p-12 lg:p-20 text-white">
+                    <h2 class="text-4xl font-bold tracking-tighter mb-4">Request a Proposal</h2>
+                    <p class="text-slate-400 mb-12">Let's discuss your technical requirements and success metrics.</p>
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Full Name" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:outline-none focus:border-actionBlue transition-all">
+                            <input type="email" placeholder="Work Email" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:outline-none focus:border-actionBlue transition-all">
+                        </div>
+                        <input type="text" placeholder="Industry/Sector" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:outline-none focus:border-actionBlue transition-all">
+                        <textarea rows="4" placeholder="Project details and lead time requirements..." class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:outline-none focus:border-actionBlue transition-all"></textarea>
+                        <button class="w-full bg-actionBlue hover:bg-white hover:text-navy text-white font-bold py-5 rounded-xl transition-all">Submit Technical Request</button>
+                    </form>
+                </div>
+                <!-- Contact Info -->
+                <div class="lg:w-2/5 p-12 lg:p-20 bg-white/5 border-l border-white/10 text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-8 uppercase tracking-widest text-actionBlue">Direct Contact</h3>
+                        <div class="space-y-8">
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="phone-call" class="text-actionBlue mt-1"></i>
+                                <div>
+                                    <p class="text-slate-400 text-sm">Main Office</p>
+                                    <p class="text-xl font-medium tracking-tight">610-481-0132</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="map-pin" class="text-actionBlue mt-1"></i>
+                                <div>
+                                    <p class="text-slate-400 text-sm">Headquarters</p>
+                                    <p class="text-xl font-medium tracking-tight">860 Broad Street, Suite #112<br>Emmaus, PA 18049</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="mail" class="text-actionBlue mt-1"></i>
+                                <div>
+                                    <p class="text-slate-400 text-sm">Support</p>
+                                    <p class="text-xl font-medium tracking-tight">info@gemsmanufacturing.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20 flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-navy transition-all"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-navy transition-all"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-6 h-6 bg-navy flex items-center justify-center rounded-sm">
+                        <span class="text-white font-bold text-[10px]">G</span>
+                    </div>
+                    <span class="font-bold tracking-tighter text-sm uppercase">GEMS MANUFACTURING SYSTEMS</span>
+                </div>
+                <p class="text-slate-400 text-xs tracking-widest uppercase">Copyright © 2026 GEMS - All Rights Reserved.</p>
+                <div class="flex gap-8 text-[10px] font-bold uppercase tracking-widest text-slate-500">
+                    <a href="#" class="hover:text-actionBlue transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-actionBlue transition-colors">Compliance</a>
+                    <a href="#" class="hover:text-actionBlue transition-colors">Sustainability</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lucide Icons
+        lucide.createIcons();
+
+        // Reveal Animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // FAQ Toggle
+        function toggleFaq(id) {
+            const body = document.getElementById(`faq-body-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if (body.style.maxHeight) {
+                body.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                body.style.maxHeight = body.scrollHeight + "px";
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+    </script>
+</body>
+</html>
